@@ -1,0 +1,79 @@
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python build / tooling
+build/
+dist/
+.eggs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# ======================
+# Node / React
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+
+# Vite / CRA
+.vite/
+.cache/
+
+# ======================
+# Frontend tooling
+# ======================
+.eslintcache
+.stylelintcache
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# Testing
+# ======================
+coverage/
+
+# ======================
+# Misc
+# ======================
+*.tmp
+*.temp

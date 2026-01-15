@@ -1,0 +1,39 @@
+.job-session-grid {
+    display: grid;
+    /* Left Panel (Job), Center (Resume), Right (Controls) */
+    grid-template-columns: 300px 1fr 320px; 
+    height: calc(100vh - var(--header-height));
+    width: 100%;
+    overflow: hidden;
+  }
+  
+  /* Common Panel Styles */
+  .panel-left, .panel-right {
+    background-color: var(--bg-panel);
+    border-right: 1px solid rgba(255,255,255,0.05);
+    border-left: 1px solid rgba(255,255,255,0.05);
+    padding: 1.5rem;
+    overflow-y: auto;
+  }
+  
+  /* The Workspace (Center) */
+  .panel-center {
+    background-color: #0b1120; /* Slightly darker to make paper pop */
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    overflow-y: auto;
+    position: relative;
+  }
+  
+  /* The Resume "Paper" */
+  .resume-paper {
+    width: 100%;
+    max-width: 800px; /* A4-ish width */
+    min-height: 1100px;
+    background-color: white; /* Or very light grey #f8fafc */
+    color: #1e293b; /* Dark text on paper */
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border-radius: 2px;
+  }

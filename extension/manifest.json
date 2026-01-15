@@ -1,0 +1,8 @@
+{
+    "manifest_version": 3,
+    "name": "Resume Intelligence Copilot",
+    "version": "1.0",
+    "permissions": ["activeTab"],
+    "background": { "service_worker": "background.js" }
+  }
+  

@@ -1,0 +1,59 @@
+.session-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr 300px; /* Fixed sidebars, fluid center */
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* --- Left & Right Panels --- */
+  .col-left, .col-right {
+    padding: 24px;
+    border-right: 1px solid var(--border-subtle);
+    border-left: 1px solid var(--border-subtle);
+    background: var(--bg-app);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    overflow-y: auto; /* Allow scrolling if content is long */
+  }
+  
+  /* --- Center Workspace (The Grey Void) --- */
+  .col-center {
+    background: #121212; /* Slightly darker than app bg for contrast */
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    overflow-y: auto; /* The window scrolls, not the paper */
+    position: relative;
+  }
+  
+  /* --- The Resume "Paper" --- */
+  .resume-paper {
+    background: white;
+    color: #1a1a1a;
+    width: 100%;
+    max-width: 800px; /* A4 width ish */
+    min-height: 1100px; /* A4 height */
+    padding: 50px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    margin-bottom: 40px;
+    border-radius: 2px;
+    font-family: 'Times New Roman', serif;
+    line-height: 1.5;
+  }
+  
+  /* --- Tags for Keywords --- */
+  .tag-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .tag-missed {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+  }
